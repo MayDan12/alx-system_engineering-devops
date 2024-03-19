@@ -7,6 +7,8 @@ import re
 import requests
 import sys
 
+import utils.transport
+import utils.session
 REST_API = "https://jsonplaceholder.typicode.com"
 
 if __name__ == '__main__':
